@@ -1,0 +1,11 @@
+{%- assign here = page.url | replace: 'index.html', '' -%}
+<header class="site-header">
+    <a class="brand" href="/"{% if here == '/' %} aria-current="page"{% endif %}>{{ site.name | downcase | escape }}</a>
+    <nav class="site-nav" aria-label="Primary">
+        {%- for item in site.data.navigation %}
+        {%- unless item.url == here %}
+        <a href="{{ item.url }}">{{ item.label | escape }}</a>
+        {%- endunless %}
+        {%- endfor %}
+    </nav>
+</header>

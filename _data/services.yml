@@ -10,14 +10,6 @@ contact:
     - label: LinkedIn
       url: https://www.linkedin.com/in/ishaanansari/
 
-nav:
-  - label: Home
-    url: /
-  - label: Writing
-    url: https://gradientascent101.substack.com/
-  - label: GitHub
-    url: https://github.com/Ishaan-ansari/
-
 hero:
   heading: Work with me
   lead: >-
