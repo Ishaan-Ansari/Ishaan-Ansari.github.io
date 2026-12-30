@@ -1,0 +1,11 @@
+# Primary navigation, shared by every page via _includes/header.html.
+# The link for the page you are on is hidden automatically.
+
+- label: home
+  url: /
+- label: services
+  url: /services/
+- label: writing
+  url: https://gradientascent101.substack.com/
+- label: github
+  url: https://github.com/Ishaan-ansari/
