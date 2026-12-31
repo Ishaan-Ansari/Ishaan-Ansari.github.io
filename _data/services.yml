@@ -19,16 +19,29 @@ hero:
   availability: Currently open to a few focused engagements.
 
 offerings:
+  - title: Model Fine-Tuning & Evaluation
+    summary: >-
+      For teams that have outgrown prompting. I domain-adapt or post-train open models so 
+      they're faster, cheaper, and better at your specific task, and I build the eval harness to prove it.
+
+    bullets:
+      - SFT / LoRA / QLoRA / continued pre-training
+      - RL post-training (GRPO, reward design)
+      - Eval suite + benchmark vs. your current setup
+      - Deployable checkpoint + handoff
+
   - title: RAG & Agentic Systems
     summary: >-
       Production-grade retrieval pipelines and agent architectures that reason
       over your data, call tools, and run real workflows, with human oversight
-      where it matters.
+      where it matters. so you can trust the output.
+
     bullets:
       - Retrieval pipeline over your documents and data
       - Grounded answers with citations
       - Tool-using agents with human-in-the-loop review
       - Evaluation for accuracy and hallucination
+      - API or chat interface
 
   - title: Search, Retrieval & Recommendation
     summary: >-
@@ -40,34 +53,22 @@ offerings:
       - Offline metrics and A/B test design
       - Relevance diagnostics on your current system
 
-  - title: LLM Evaluation & Infrastructure
+  - title: AI Audit & Advisory
     summary: >-
-      For teams shipping LLM features that must stay reliable, observable, and
-      affordable as usage grows. I build the evaluation pipeline and the backend
-      layer around it.
+      A focused sprint to assess an existing LLM system or map where AI can actually help your business, ending in a concrete, prioritized roadmap you can act on.
     bullets:
-      - Evaluation suite and regression harness for what you already run
-      - Tracing, monitoring, and cost and latency budgets
-      - Guardrails and fallbacks for production traffic
-      - Written findings with a prioritized fix list
-
-  - title: MLOps & ML Pipelines
-    summary: >-
-      From raw data to production inference. End-to-end pipelines that keep
-      your models reproducible, monitored, and reliable at scale.
-    bullets:
-      - Data and feature pipelines with versioning
-      - Training and deployment automation
-      - Monitoring for drift and quality
-      - Documentation and handoff to your team
+      - System / opportunity review
+      - Eval harness for what you already run
+      - Prioritized roadmap + cost estimate
+      - 1–2 week turnaround
 
 steps:
   - title: Intro call
-    text: A short call to understand the problem and whether I'm the right fit.
-  - title: Scoped proposal
+    text: A short 30 min call to understand the problem and whether I'm the right fit.
+  - title: Fixed-scope proposal
     text: Clear deliverables, timeline, and price before any work starts.
   - title: Build
-    text: I build it with regular check-ins and working demos, so you see progress as it happens.
+    text: I build it, with progress you can see along the way.
   - title: Handoff & support
     text: Deployed, documented, and handed over, with follow-up support where it makes sense.
 
