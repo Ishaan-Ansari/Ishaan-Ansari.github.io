@@ -1,0 +1,19 @@
+# Content for the /bookshelf/ page. Rendered by bookshelf.html.
+
+current:
+  title: Thinking, Fast and Slow
+  author: Daniel Kahneman
+
+shelf:
+  - title: The Fountainhead
+    author: Ayn Rand
+  - title: The Selfish Genes
+    author: Richard Dawkins
+  - title: Surely You're Joking, Mr. Feynman!
+    author: Richard P. Feynman
+  - title: Essays
+    author: Paul Graham
+  - title: "Gödel, Escher, Bach: An Eternal Golden Braid"
+    author: Douglas R. Hofstadter
+
+note: Instead of reading a volume of books, I prefer to read a few good ones and keep coming back to them.

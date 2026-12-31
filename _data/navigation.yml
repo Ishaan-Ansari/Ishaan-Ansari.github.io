@@ -5,6 +5,8 @@
   url: /
 - label: services
   url: /services/
+- label: bookshelf
+  url: /bookshelf/
 - label: writing
   url: https://gradientascent101.substack.com/
 - label: github

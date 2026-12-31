@@ -1,0 +1,25 @@
+---
+layout: page
+title: Bookshelf
+description: "Books that shaped how Ishaan Ansari thinks: the one in progress and the few worth coming back to."
+lead: Books that shaped how I think.
+permalink: /bookshelf/
+---
+{%- assign books = site.data.books %}
+<section class="section" id="reading" aria-labelledby="reading-title">
+    <h2 class="label" id="reading-title">Currently reading</h2>
+    <div class="entry">
+        <h3 class="display-title">{{ books.current.title | escape }}</h3>
+        <p class="entry-desc">{{ books.current.author | escape }}</p>
+    </div>
+</section>
+
+<section class="section" id="books" aria-labelledby="books-title">
+    <h2 class="label" id="books-title">Books</h2>
+    <ul class="entries entries-tight">
+        {%- for book in books.shelf %}
+        <li class="entry-head"><span class="entry-title">{{ book.title | escape }}</span><span class="meta">{{ book.author | escape }}</span></li>
+        {%- endfor %}
+    </ul>
+    <p class="more">{{ books.note | escape }}</p>
+</section>

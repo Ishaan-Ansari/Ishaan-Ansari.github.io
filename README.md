@@ -12,6 +12,7 @@ Every page shares one theme, so build new pages from the same pieces.
 * `_includes/head.html`, `header.html` and `footer.html` are the shared head (meta tags, fonts, analytics, CSS), header and footer. `_data/navigation.yml` drives the header links and hides the link to the page you are on.
 * `_layouts/default.html` is the whole homepage (sections, section index, newsletter). It never outputs `{{ content }}`, so it can't wrap other pages.
 * `/services/` is a standalone page: `services.html` holds only front matter and `_layouts/services.html` renders it from `_data/services.yml`.
+* `_layouts/page.html` is the shell for simple pages (title, optional lead, then the page body). `bookshelf.html` uses it and reads its books from `_data/books.yml`.
 * `images/profile.jpg` is the small round photo in the hero and `images/signature.png` is the signature in the contact section.
 
 ## issues
