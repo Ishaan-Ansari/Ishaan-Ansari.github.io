@@ -1,0 +1,35 @@
+{%- comment -%}
+  Shell for simple pages: shared head, header and footer around a title, an optional lead and the page body.
+  Front matter: title (required), heading (H1, defaults to title), description, lead.
+{%- endcomment -%}
+{%- assign heading = page.heading | default: page.title -%}
+{%- capture full_title %}{{ page.title }} | {{ site.name }}{% endcapture -%}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% include head.html title=full_title description=page.description path=page.url %}
+</head>
+
+<body id="top">
+    <div class="container">
+        {% include header.html %}
+
+        <main>
+            <div class="page-intro">
+                <h1>{{ heading | escape }}</h1>
+                {%- if page.lead %}
+                <p class="tagline">{{ page.lead | escape }}</p>
+                {%- endif %}
+            </div>
+
+            <div class="sections">
+                {{ content }}
+            </div>
+        </main>
+
+        {% include footer.html %}
+    </div>
+</body>
+
+</html>
