@@ -532,11 +532,13 @@ h1 {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--muted-foreground);
+  text-align: center;
 }
 
 .newsletter {
   display: flex;
   max-width: 21rem;
+  margin-inline: auto;
 }
 
 .newsletter input[type='email'] {
@@ -579,6 +581,7 @@ h1 {
   font-size: 13px;
   line-height: 1.25rem;
   color: var(--muted-foreground);
+  text-align: center;
 }
 
 .newsletter-msg.is-ok {
@@ -588,7 +591,7 @@ h1 {
 .signature {
   width: auto;
   height: 2.75rem;
-  margin-top: 2rem;
+  margin: 2rem auto 0;
 }
 
 /* Services page */
