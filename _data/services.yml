@@ -72,22 +72,6 @@ steps:
   - title: Handoff & support
     text: Deployed, documented, and handed over, with follow-up support where it makes sense.
 
-engagements:
-  - title: Focused sprint
-    text: >-
-      1 to 4 weeks. A scoped problem and a clear deliverable. Good for
-      architecture reviews, proof-of-concept builds, and fast fixes for critical
-      production bottlenecks.
-  - title: Extended collaboration
-    text: >-
-      Ongoing. Embedded as a technical partner, most useful when you are
-      building something novel and need consistent depth over time.
-  - title: Mentorship
-    text: >-
-      I help undergraduate and master's students break into AI with strategic,
-      no-fluff guidance. Students from diverse backgrounds are especially
-      encouraged to reach out.
-
 proof:
   text: >-
    I don't just integrate APIs. I fine-tune models, architect custom retrieval and ranking models, and ship them at scale. 

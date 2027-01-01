@@ -89,18 +89,6 @@
                     </ol>
                 </section>
 
-                <section class="section" id="engagements" aria-labelledby="engagements-title">
-                    <h2 class="label" id="engagements-title">Ways to work together</h2>
-                    <dl class="defs">
-                        {%- for engagement in svc.engagements %}
-                        <div class="def">
-                            <dt>{{ engagement.title | escape }}</dt>
-                            <dd>{{ engagement.text | escape }}</dd>
-                        </div>
-                        {%- endfor %}
-                    </dl>
-                </section>
-
                 <section class="section" id="why-me" aria-labelledby="proof-title">
                     <h2 class="label" id="proof-title">Why me</h2>
                     <p class="copy">{{ svc.proof.text | escape }}</p>
